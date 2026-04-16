@@ -1,6 +1,5 @@
 import { useEffect } from "react";
 import 'remixicon/fonts/remixicon.css'
-
 import Navbar from './component/Navbar';
 import LandingPage from './component/LandingPage'
 import Marquee from './component/Marquee'
@@ -9,7 +8,7 @@ import Eyes from './component/Eyes';
 import Featured from './component/Featured';
 import Cards from './component/Cards';
 import Footer from './component/Footer';
-import Cursor from "./component/Cursor"
+// import Cursor from "./component/Cursor"
 import LocomotiveScroll from 'locomotive-scroll';
 
 function App() {
